@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PortGAMES | Biblioteca Gaming</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090d18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #10182a;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #263653;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #36aaff;
+}
+
+.logo span {
+  color: #a46aff;
+}
+
+nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav a:hover {
+  color: #36aaff;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(135deg, #101c39, #241442);
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #36aaff;
+}
+
+.hero p {
+  color: #c0c8dc;
+  margin-bottom: 25px;
+}
+
+.search {
+  width: 90%;
+  max-width: 500px;
+  padding: 15px;
+  border: 1px solid #38547e;
+  border-radius: 10px;
+  background: #111c30;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+main {
+  padding: 40px 7%;
+}
+
+.section-title {
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 22px;
+}
+
+.game {
+  background: #131d30;
+  border: 1px solid #263b5c;
+  border-radius: 13px;
+  overflow: hidden;
+  transition: 0.25s;
+}
+
+.game:hover {
+  transform: translateY(-5px);
+  border-color: #36aaff;
+}
+
+.cover {
+  width: 100%;
+  height: 220px;
+  background: #080e1b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.info {
+  padding: 17px;
+}
+
+.info h3 {
+  margin-bottom: 9px;
+}
+
+.category {
+  color: #a5b4fc;
+  font-size: 13px;
+}
+
+.play {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  padding: 11px;
+  background: linear-gradient(90deg, #087ed0, #7844c9);
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.play:hover {
+  filter: brightness(1.2);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+  color: #8492a8;
+  border-top: 1px solid #263653;
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Port<span>GAMES</span></div>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#catalogo">Juegos</a>
+    <a href="#footer">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Bienvenido a <span>PortGAMES</span></h1>
+  <p>Tu biblioteca de videojuegos para navegador.</p>
+
+  <input
+    class="search"
+    type="text"
+    id="search"
+    placeholder="🔎 Buscar videojuegos..."
+  >
+</section>
+
+<main id="catalogo">
+
+  <h2 class="section-title">🎮 Nuestro catálogo</h2>
+
+  <div class="games" id="games">
+
+    <!-- FIFA 19 -->
+    <article class="game" data-name="fifa 19" data-category="futbol">
+      <div class="cover">
+        <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6247/6247320_sd.jpg"
+        alt="FIFA 19"
+        onerror="this.style.display='none'">
+      </div>
+      <div class="info">
+        <h3>FIFA 19</h3>
+        <p class="category">⚽ Fútbol</p>
+        <a class="play" href="https://fifa19.gamingretro.online" target="_blank" rel="noopener noreferrer">JUGAR AHORA ↗</a>
+      </div>
+    </article>
+
+    <!-- FIFA 16 -->
+    <article class="game" data-name="fifa 16" data-category="futbol">
+      <div class="cover">
+        <img src="https://static.standard.co.uk/s3fs-public/thumbnails/image/2015/07/10/16/Fifa%20Henderson.jpg?auto=webp&quality=75&width=960"
+        alt="FIFA 16"
+        onerror="this.style.display='none'">
+      </div>
+      <div class="info">
+        <h3>FIFA 16</h3>
+        <p class="category">⚽ Fútbol</p>
+        <a class="play" href="https://fifa16.gamingretro.online" target="_blank" rel="noopener noreferrer">JUGAR AHORA ↗</a>
+      </div>
+    </article>
+
+    <!-- FIFA MUNDIAL 2014 -->
+    <article class="game" data-name="fifa 2014 edicion mundial fifa mundial" data-category="futbol">
+      <div class="cover">
+        <img src="https://media.vandal.net/m/23382/ea-sports-copa-mundial-de-la-fifa-brasil-2014-20144212108_1.jpg"
+        alt="FIFA Mundial 2014"
+        onerror="this.style.display='none'">
+      </div>
+      <div class="info">
+        <h3>FIFA Mundial 2014</h3>
+        <p class="category">⚽ Fútbol</p>
+        <a class="play" href="https://fifa14wc.gamingretro.online" target="_blank" rel="noopener noreferrer">JUGAR AHORA ↗</a>
+      </div>
+    </article>
+
+    <!-- PES 6 -->
+    <article class="game" data-name="pes 6 pro evolution soccer" data-category="futbol">
+      <div class="cover">
+        <img src="https://pliki.ppe.pl/storage/acbe7befca449d87c4b2/acbe7befca449d87c4b2.jpg"
+        alt="PES 6"
+        onerror="this.style.display='none'">
+      </div>
+      <div class="info">
+        <h3>Pro Evolution Soccer 6</h3>
+        <p class="category">⚽ Fútbol</p>
+        <a class="play" href="https://pes6.optijuegos.net" target="_blank" rel="noopener noreferrer">JUGAR AHORA ↗</a>
+      </div>
+    </article>
+
+    <!-- PES 2011 -->
+    <article class="game" data-name="pes 2011" data-category="futbol">
+      <div class="cover">
+        <img src="https://img.europapress.es/fotoweb/fotonoticia_20101013175233_412.jpg"
+        alt="PES 2011"
+        onerror="this.style.display='none'">
+      </div>
+      <div class="info">
+        <h3>PES 2011</h3>
+        <p class="category">⚽ Fútbol</p>
+        <a class="play" href="https://pes11.optijuegos.net" target="_blank" rel="noopener noreferrer">JUGAR AHORA ↗</a>
+      </div>
+    </article>
+
+    <!-- PES 2013 -->
+    <article class="game" data-name="pes 2013" data-category="futbol">
+      <div class="cover">
+        <img src="https://www.discoazul.fr/uploads/media/images/pro-evolution-soccer-2013-ps2-1.jpg"
+        alt="PES 2013"
+        onerror="this.style.display='none'">
+      </div>
+      <div class="info">
+        <h3>PES 2013</h3>
+        <p class="category">⚽ Fútbol</p>
+        <a class="play" href="https://pes13.optijuegos.net" target="_blank" rel="noopener noreferrer">JUGAR AHORA ↗</a>
+      </div>
+    </article>
+
+    <!-- MINECRAFT -->
+    <article class="game" data-name="minecraft" data-category="aventura">
+      <div class="cover">
+        <img src="https://i5.walmartimages.com/asr/cadf0037-11aa-4631-a0ec-6604ee5eeb78.292b0abe137f449fa560891d17e7460c.jpeg"
+        alt="Minecraft"
+        onerror="this.style.display='none'">
+      </div>
+      <div class="info">
+        <h3>Minecraft</h3>
+        <p class="category">⛏️ Aventura</p>
+        <a class="play" href="https://gx-launcher.github.io" target="_blank" rel="noopener noreferrer">JUGAR AHORA ↗</a>
+      </div>
+    </article>
+
+    <!-- FORTNITE -->
+    <article class="game" data-name="fortnite" data-category="accion">
+      <div class="cover">
+        <img src="https://cdn1.epicgames.com/offer/fn/FNBR_40-40_C7S2_Venison_EGS_Launcher_Blade_1200x1600_1200x1600-858fcbb83fb34b6ea6cb558a07fa4b7c"
+        alt="Fortnite"
+        onerror="this.style.display='none'">
+      </div>
+      <div class="info">
+        <h3>Fortnite</h3>
+        <p class="category">🎯 Acción</p>
+        <a class="play" href="https://play.geforcenow.com" target="_blank" rel="noopener noreferrer">JUGAR AHORA ↗</a>
+      </div>
+    </article>
+
+    <!-- BLOOD STRIKE -->
+    <article class="game" data-name="blood strike" data-category="accion">
+      <div class="cover">
+        <img src="https://blue.kumparan.com/image/upload/fl_progressive%2Cfl_lossy%2Cc_fill%2Cf_auto%2Cq_auto%3Abest%2Cw_640/v1634025439/01hmxkez0w773bxpywztkf0pjw.jpg"
+        alt="Blood Strike"
+        onerror="this.style.display='none'">
+      </div>
+      <div class="info">
+        <h3>Blood Strike</h3>
+        <p class="category">🎯 Acción</p>
+        <a class="play" href="https://play.geforcenow.com" target="_blank" rel="noopener noreferrer">JUGAR AHORA ↗</a>
+      </div>
+    </article>
+
+  </div>
+
+  <p id="empty" style="display:none; text-align:center; margin-top:30px; color:#aab6ca;">
+    No encontramos ese videojuego.
+  </p>
+
+</main>
+
+<footer id="footer">
+  <p>© 2026 PortGAMES | Una biblioteca para jugadores.</p>
+</footer>
+
+<script>
+const search = document.getElementById("search");
+const games = document.querySelectorAll(".game");
+const empty = document.getElementById("empty");
+
+search.addEventListener("input", function() {
+
+  const query = search.value.toLowerCase().trim();
+  let visible = 0;
+
+  games.forEach(game => {
+
+    const name = game.dataset.name;
+    const category = game.dataset.category;
+
+    const match = name.includes(query) ||
+                  category.includes(query);
+
+    game.style.display = match ? "block" : "none";
+
+    if (match) visible++;
+
+  });
+
+  empty.style.display = visible === 0 ? "block" : "none";
+
+});
+</script>
+
+</body>
+</html>
